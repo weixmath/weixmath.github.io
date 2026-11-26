@@ -393,7 +393,7 @@
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected gen lead" data-motif="video">
+        <li class="pub-item" data-tags="selected gen lead" data-motif="video" data-img="assets/mostyle.webp">
           <div class="pub-thumb"></div>
           <div class="pub-body">
             <div class="pub-title">Stylized Video Generation via Decoupled Data Synthesis and Gated Style Token Injection</div>
@@ -441,7 +441,7 @@
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected gen lead" data-motif="crossmodal">
+        <li class="pub-item" data-tags="selected gen lead" data-motif="crossmodal" data-img="assets/reex.png">
           <div class="pub-thumb"></div>
           <div class="pub-body">
             <div class="pub-title">Robust Cross-Modal Retrieval via Generative Semantic Refinement and Exclusion-Guided Adaptation</div>
@@ -508,7 +508,7 @@
           </div>
         </li>
 
-        <li class="pub-item" data-tags="gen" data-motif="crossmodal">
+        <li class="pub-item" data-tags="gen" data-motif="crossmodal" data-img="assets/tesg.png">
           <div class="pub-thumb"></div>
           <div class="pub-body">
             <div class="pub-title">TeSG: Textual Semantic Guidance for Infrared and Visible Image Fusion</div>
@@ -517,7 +517,7 @@
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected 3d lead" data-motif="spectral">
+        <li class="pub-item" data-tags="selected 3d lead" data-motif="spectral" data-img="assets/gsdtta.png">
           <div class="pub-thumb"></div>
           <div class="pub-body">
             <div class="pub-title">3D Test-Time Adaptation via Graph Spectral Driven Point Shift</div>
@@ -583,7 +583,7 @@
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected 3d lead" data-motif="viewgcn">
+        <li class="pub-item" data-tags="selected 3d lead" data-motif="viewgcn" data-img="assets/cvr2021.png">
           <div class="pub-thumb"></div>
           <div class="pub-body">
             <div class="pub-title">Learning Canonical View Representation for 3D Shape Recognition with Arbitrary Views</div>
@@ -599,7 +599,7 @@
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected 3d" data-motif="pointcloud">
+        <li class="pub-item" data-tags="selected 3d" data-motif="pointcloud" data-img="assets/eccv2020.png">
           <div class="pub-thumb"></div>
           <div class="pub-body">
             <div class="pub-title">Deep Positional and Relational Feature Learning for Rotation-Invariant Point Cloud Analysis</div>
@@ -762,8 +762,15 @@
 
     document.querySelectorAll('.pub-item').forEach(item => {
       const thumb = item.querySelector('.pub-thumb');
+      const img = item.dataset.img;
       const motif = item.dataset.motif || 'pointcloud';
-      if (thumb) thumb.innerHTML = MOTIFS[motif] || MOTIFS.pointcloud;
+      if (thumb) {
+        if (img) {
+          thumb.innerHTML = `<img src="${img}" alt="Paper figure" loading="lazy" style="width:100%;height:100%;object-fit:contain;background:#ffffff;padding:3px;" />`;
+        } else {
+          thumb.innerHTML = MOTIFS[motif] || MOTIFS.pointcloud;
+        }
+      }
     });
 
     const buttons = document.querySelectorAll('.filter-btn');
