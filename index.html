@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Xin Wei (卫鑫) | Xidian University</title>
-  <meta name="description" content="Xin Wei, Huashan Elite Associate Professor at the State Key Laboratory of Integrated Services Networks (ISN), Xidian University. Research on 3D Vision, Video Generation, Multimodal Learning, and AI4S." />
+  <title>Xin Wei | Xidian University</title>
+  <meta name="description" content="Xin Wei, Associate Professor at Xidian University. Research on 3D Vision, 3D Gaussian Splatting, Video Generation, and Multimodal Generalization." />
   <style>
     :root {
       --bg: #ffffff;
@@ -21,13 +21,8 @@
       --badge-role-text: #15803d;
     }
 
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
@@ -38,14 +33,8 @@
       font-size: 15.5px;
     }
 
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
 
     .nav-wrap {
       position: sticky;
@@ -57,7 +46,7 @@
     }
 
     nav {
-      max-width: 960px;
+      max-width: 980px;
       margin: 0 auto;
       padding: 12px 20px;
       display: flex;
@@ -67,39 +56,14 @@
       gap: 10px;
     }
 
-    .nav-brand {
-      font-weight: 700;
-      font-size: 16px;
-      color: var(--text);
-    }
+    .nav-brand { font-weight: 700; font-size: 16px; color: var(--text); }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; }
+    .nav-links a { color: var(--muted); font-weight: 500; }
+    .nav-links a:hover { color: var(--accent); text-decoration: none; }
 
-    .nav-links {
-      display: flex;
-      gap: 18px;
-      flex-wrap: wrap;
-      font-size: 14px;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      font-weight: 500;
-    }
-
-    .nav-links a:hover {
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    main {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 36px 20px 64px;
-    }
+    main { max-width: 980px; margin: 0 auto; padding: 36px 20px 64px; }
 
     .hero {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 20px;
       padding-bottom: 28px;
       border-bottom: 1px solid var(--border);
     }
@@ -122,6 +86,7 @@
       flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 16px;
+      align-items: center;
     }
 
     .pill {
@@ -138,20 +103,20 @@
       transition: border-color 0.15s, background 0.15s;
     }
 
-    .pill:hover {
+    a.pill:hover {
       border-color: var(--accent);
       background: var(--accent-soft);
       color: var(--accent);
       text-decoration: none;
     }
 
-    .interests {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 12px;
+    .email-pill {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      color: var(--muted);
     }
 
+    .interests { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
     .interest-tag {
       font-size: 13px;
       padding: 3px 10px;
@@ -161,14 +126,8 @@
       font-weight: 500;
     }
 
-    section {
-      padding: 28px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    section:last-of-type {
-      border-bottom: none;
-    }
+    section { padding: 28px 0; border-bottom: 1px solid var(--border); }
+    section:last-of-type { border-bottom: none; }
 
     h2 {
       margin: 0 0 16px;
@@ -181,33 +140,23 @@
       list-style: none;
       padding: 0;
       margin: 0;
-      max-height: 310px;
+      max-height: 260px;
       overflow-y: auto;
       padding-right: 6px;
     }
 
     .news-list li {
       display: grid;
-      grid-template-columns: 82px 1fr;
+      grid-template-columns: 78px 1fr;
       gap: 12px;
       padding: 6px 0;
       font-size: 14.5px;
       border-bottom: 1px dashed #f1f5f9;
     }
 
-    .news-date {
-      font-weight: 600;
-      color: var(--accent);
-      font-variant-numeric: tabular-nums;
-    }
+    .news-date { font-weight: 600; color: var(--accent); font-variant-numeric: tabular-nums; }
 
-    .filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 18px;
-    }
-
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
     .filter-btn {
       border: 1px solid var(--border);
       background: var(--surface);
@@ -219,17 +168,8 @@
       cursor: pointer;
       transition: all 0.15s;
     }
-
-    .filter-btn:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .filter-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
+    .filter-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .filter-btn.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
 
     .pub-list {
       list-style: none;
@@ -241,6 +181,10 @@
     }
 
     .pub-item {
+      display: grid;
+      grid-template-columns: 164px 1fr;
+      gap: 16px;
+      align-items: center;
       padding: 14px 16px;
       border: 1px solid var(--border);
       border-radius: 10px;
@@ -253,23 +197,30 @@
       box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
     }
 
-    .pub-item.hidden {
-      display: none;
+    .pub-item.hidden { display: none; }
+
+    .pub-thumb {
+      width: 164px;
+      height: 102px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
 
-    .pub-title {
-      font-weight: 600;
-      font-size: 15.5px;
-      color: var(--text);
-      margin-bottom: 4px;
+    .pub-thumb svg {
+      width: 100%;
+      height: 100%;
+      display: block;
     }
 
-    .pub-authors {
-      font-size: 14px;
-      color: var(--muted);
-      margin-bottom: 6px;
-    }
+    .pub-body { min-width: 0; }
 
+    .pub-title { font-weight: 600; font-size: 15.5px; color: var(--text); margin-bottom: 4px; }
+    .pub-authors { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
     .pub-authors strong {
       color: var(--text);
       text-decoration: underline;
@@ -277,14 +228,7 @@
       text-underline-offset: 2px;
     }
 
-    .pub-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      font-size: 13px;
-    }
-
+    .pub-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; }
     .venue-badge {
       font-weight: 600;
       padding: 2px 8px;
@@ -293,27 +237,10 @@
       border: 1px solid var(--border);
       color: var(--text);
     }
+    .venue-badge.top { background: var(--badge-top); border-color: #fecaca; color: var(--badge-top-text); }
+    .role-badge { padding: 2px 8px; border-radius: 5px; background: var(--badge-role); color: var(--badge-role-text); font-weight: 500; }
 
-    .venue-badge.top {
-      background: var(--badge-top);
-      border-color: #fecaca;
-      color: var(--badge-top-text);
-    }
-
-    .role-badge {
-      padding: 2px 8px;
-      border-radius: 5px;
-      background: var(--badge-role);
-      color: var(--badge-role-text);
-      font-weight: 500;
-    }
-
-    .pub-links {
-      display: inline-flex;
-      gap: 8px;
-      margin-left: auto;
-    }
-
+    .pub-links { display: inline-flex; gap: 8px; margin-left: auto; }
     .pub-links a {
       font-size: 12.5px;
       font-weight: 600;
@@ -323,42 +250,12 @@
       color: var(--accent);
       background: var(--surface);
     }
+    .pub-links a:hover { background: var(--accent-soft); border-color: var(--accent); text-decoration: none; }
 
-    .pub-links a:hover {
-      background: var(--accent-soft);
-      border-color: var(--accent);
-      text-decoration: none;
-    }
-
-    .two-col {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px 18px;
-    }
-
-    .card h3 {
-      margin: 0 0 10px;
-      font-size: 16px;
-      color: var(--text);
-    }
-
-    .card ul {
-      margin: 0;
-      padding-left: 18px;
-      font-size: 14.5px;
-      color: var(--muted);
-    }
-
-    .card li {
-      margin-bottom: 6px;
-    }
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; }
+    .card h3 { margin: 0 0 8px; font-size: 16px; color: var(--text); }
+    .card p { margin: 0; font-size: 14.5px; color: var(--muted); }
 
     .callout {
       background: var(--accent-soft);
@@ -369,7 +266,7 @@
     }
 
     footer {
-      max-width: 960px;
+      max-width: 980px;
       margin: 0 auto;
       padding: 20px 20px 40px;
       font-size: 13px;
@@ -380,9 +277,11 @@
       gap: 8px;
     }
 
-    @media (max-width: 640px) {
+    @media (max-width: 680px) {
       .hero h1 { font-size: 26px; }
       .news-list li { grid-template-columns: 1fr; gap: 2px; }
+      .pub-item { grid-template-columns: 1fr; }
+      .pub-thumb { width: 100%; height: 130px; }
       .pub-links { margin-left: 0; }
     }
   </style>
@@ -395,7 +294,6 @@
         <a href="#about">About</a>
         <a href="#news">News</a>
         <a href="#publications">Publications</a>
-        <a href="#grants">Grants &amp; Honors</a>
         <a href="#service">Service</a>
         <a href="#students">Prospective Students</a>
       </div>
@@ -404,38 +302,34 @@
 
   <main>
     <section id="about" class="hero">
-      <div>
-        <h1>Xin Wei (卫鑫)</h1>
-        <p class="hero-sub">
-          Huashan Elite Associate Professor &amp; M.S. Supervisor<br />
-          <a href="https://isn.xidian.edu.cn/" target="_blank" rel="noopener">State Key Laboratory of Integrated Services Networks (ISN)</a>, Xidian University<br />
-          Intelligent Information Processing Group (IIP-XDU, PI: Prof. Nannan Wang)
-        </p>
+      <h1>Xin Wei</h1>
+      <p class="hero-sub">
+        Associate Professor, State Key Laboratory of Integrated Services Networks (ISN)<br />
+        Intelligent Information Processing Group (IIP-XDU), Xidian University
+      </p>
 
-        <div class="link-pills">
-          <a class="pill" href="mailto:weixin@xidian.edu.cn">Email: weixin@xidian.edu.cn</a>
-          <a class="pill" href="https://scholar.google.com/citations?user=pTRfFMkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
-          <a class="pill" href="https://openreview.net/profile?id=~Xin_Wei3" target="_blank" rel="noopener">OpenReview</a>
-          <a class="pill" href="https://orcid.org/0000-0002-1398-0445" target="_blank" rel="noopener">ORCID</a>
-          <a class="pill" href="https://github.com/weixmath" target="_blank" rel="noopener">GitHub</a>
-          <a class="pill" href="https://faculty.xidian.edu.cn/weixin/zh_CN/index.htm" target="_blank" rel="noopener">Xidian Homepage (中文)</a>
-        </div>
+      <div class="link-pills">
+        <span class="pill email-pill">weixin [at] xidian.edu.cn</span>
+        <a class="pill" href="https://scholar.google.com/citations?user=pTRfFMkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="pill" href="https://openreview.net/profile?id=~Xin_Wei3" target="_blank" rel="noopener">OpenReview</a>
+        <a class="pill" href="https://github.com/weixmath" target="_blank" rel="noopener">GitHub</a>
+        <a class="pill" href="https://faculty.xidian.edu.cn/weixin/zh_CN/index.htm" target="_blank" rel="noopener">Faculty Page</a>
+      </div>
 
-        <p style="margin: 0 0 10px;">
-          I joined Xidian University in March 2024 as a Huashan Elite Associate Professor. I received my Ph.D. in Mathematics from Xi'an Jiaotong University in March 2024, advised by Prof. Jian Sun, and my B.S. in Pure Mathematics from Wuhan University in June 2016.
-        </p>
-        <p style="margin: 0;">
-          I have published over 20 papers in top-tier venues including <em>IEEE TPAMI</em>, <em>IEEE TCSVT</em>, <em>IEEE TGRS</em>, <em>IEEE TIFS</em>, CVPR, ICCV, ECCV, ICML, and NeurIPS. My work bridges mathematical foundations (spectral graph theory, normalizing flows, rectified flow) with modern computer vision and generative modeling.
-        </p>
+      <p style="margin: 0 0 10px;">
+        I am an Associate Professor at Xidian University, working within the Intelligent Information Processing (IIP-XDU) group led by Prof. Nannan Wang. Previously, I received my Ph.D. in Mathematics from Xi'an Jiaotong University in March 2024 (advised by Prof. Jian Sun) and my B.S. in Pure Mathematics from Wuhan University in June 2016.
+      </p>
+      <p style="margin: 0;">
+        My research bridges mathematical foundations (spectral graph theory, normalizing flows, rectified flow) with modern computer vision and generative modeling. I have published over 20 peer-reviewed papers in <em>IEEE TPAMI</em>, <em>IEEE TCSVT</em>, <em>IEEE TGRS</em>, <em>IEEE TIFS</em>, CVPR, ICCV, ECCV, ICML, and NeurIPS.
+      </p>
 
-        <div class="interests">
-          <span class="interest-tag">Computer Vision</span>
-          <span class="interest-tag">3D Data Perception &amp; 3DGS</span>
-          <span class="interest-tag">Video Generation</span>
-          <span class="interest-tag">Multimodal &amp; Open-Set Generalization</span>
-          <span class="interest-tag">Space &amp; Remote Sensing Vision</span>
-          <span class="interest-tag">AI for Science</span>
-        </div>
+      <div class="interests">
+        <span class="interest-tag">3D Vision &amp; Point Clouds</span>
+        <span class="interest-tag">3D Gaussian Splatting</span>
+        <span class="interest-tag">Video Generation</span>
+        <span class="interest-tag">Multimodal &amp; Open-Set Generalization</span>
+        <span class="interest-tag">Space &amp; Remote Sensing Vision</span>
+        <span class="interest-tag">AI for Science</span>
       </div>
     </section>
 
@@ -443,24 +337,17 @@
       <h2>News</h2>
       <ul class="news-list">
         <li><span class="news-date">2026.10</span><span>One paper on sketch colorization accepted by <strong>IEEE TCSVT</strong>.</span></li>
-        <li><span class="news-date">2026.10</span><span>Congratulations to M.S. student Qin Yang on winning the National Scholarship!</span></li>
         <li><span class="news-date">2026.09</span><span>One paper on 3D Gaussian compression accepted by <strong>NeurIPS 2026</strong>.</span></li>
         <li><span class="news-date">2026.09</span><span>One paper on sparse-view 3DGS reconstruction (ICGS) accepted by <strong>IEEE TCSVT</strong>.</span></li>
         <li><span class="news-date">2026.06</span><span>One paper on stylized text-to-video generation accepted by <strong>ECCV 2026</strong>.</span></li>
-        <li><span class="news-date">2026.06</span><span>Awarded the 2026 Xi'an Jiaotong University Outstanding Doctoral Dissertation.</span></li>
-        <li><span class="news-date">2026.06</span><span>Selected into the Xi'an Young Talent Support Program (Class A).</span></li>
-        <li><span class="news-date">2026.06</span><span>One paper on spacecraft image super-resolution (S3R-GS) accepted by <strong>Remote Sensing</strong>.</span></li>
+        <li><span class="news-date">2026.06</span><span>One paper on spacecraft super-resolution (S3R-GS) accepted by <strong>Remote Sensing</strong>.</span></li>
         <li><span class="news-date">2026.05</span><span>Recognized as an <strong>ICML 2026 Silver Reviewer</strong>.</span></li>
         <li><span class="news-date">2026.05</span><span>Two papers on point cloud augmentation and cross-modal retrieval accepted by <strong>ICML 2026</strong>.</span></li>
         <li><span class="news-date">2026.03</span><span>One paper on satellite 3D reconstruction (Satellite-GS) accepted by <strong>IEEE TGRS</strong>.</span></li>
         <li><span class="news-date">2026.02</span><span>One paper on cross-modality semantic correspondence accepted by <strong>CVPR 2026</strong>.</span></li>
         <li><span class="news-date">2026.01</span><span>One paper on zero-shot sketch-based retrieval accepted by <strong>Neural Networks</strong>.</span></li>
         <li><span class="news-date">2025.12</span><span>One paper on face privacy protection accepted by <strong>IEEE TIFS</strong>.</span></li>
-        <li><span class="news-date">2025.11</span><span>Awarded the Shaanxi Postdoctoral Research Project Special Grant (11 recipients province-wide).</span></li>
-        <li><span class="news-date">2025.09</span><span>Awarded the National Natural Science Foundation of China (NSFC) Young Scientists Fund.</span></li>
-        <li><span class="news-date">2025.07</span><span>Awarded the National Postdoctoral Program for Innovative Talents / Support Plan (Grade B) &amp; China Postdoctoral Science Foundation General Grant (77th batch).</span></li>
         <li><span class="news-date">2025.06</span><span>One paper on 3D test-time adaptation accepted by <strong>ICCV 2025</strong>.</span></li>
-        <li><span class="news-date">2025.05</span><span>Nominated for the 2024 CSIG Doctoral Dissertation Incentive Program (21 nominees nationwide).</span></li>
       </ul>
     </section>
 
@@ -476,243 +363,270 @@
       </div>
 
       <ul class="pub-list" id="pubList">
-        <li class="pub-item" data-tags="gen">
-          <div class="pub-title">Perceptually Reparameterized Rectified Flow for Sketch Colorization</div>
-          <div class="pub-authors">Zhihua Shi, Mingrui Zhu, <strong>Xin Wei</strong>, Nannan Wang, Xinbo Gao</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">IEEE TCSVT 2026</span>
+        <li class="pub-item" data-tags="gen" data-motif="flow">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">Perceptually Reparameterized Rectified Flow for Sketch Colorization</div>
+            <div class="pub-authors">Zhihua Shi, Mingrui Zhu, <strong>Xin Wei</strong>, Nannan Wang, Xinbo Gao</div>
+            <div class="pub-meta"><span class="venue-badge top">IEEE TCSVT 2026</span></div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected 3d">
-          <div class="pub-title">Reinforcement Learning for View-Adaptive Distillation in 3D Gaussian Compression</div>
-          <div class="pub-authors">Hongji Zhao, Mingrui Zhu, <strong>Xin Wei</strong>, Nannan Wang</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">NeurIPS 2026</span>
+        <li class="pub-item" data-tags="selected 3d" data-motif="3dgs">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">Reinforcement Learning for View-Adaptive Distillation in 3D Gaussian Compression</div>
+            <div class="pub-authors">Hongji Zhao, Mingrui Zhu, <strong>Xin Wei</strong>, Nannan Wang</div>
+            <div class="pub-meta"><span class="venue-badge top">NeurIPS 2026</span></div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="3d lead">
-          <div class="pub-title">ICGS: Refining 3D Gaussian Splatting with Progressive In-Context Learning</div>
-          <div class="pub-authors">Yijie Fang, <strong>Xin Wei*</strong>, Yanjia Li, Qin Yang, Mingrui Zhu, Nannan Wang*, Xinbo Gao</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">IEEE TCSVT 2026</span>
-            <span class="role-badge">Corresponding Author</span>
+        <li class="pub-item" data-tags="3d lead" data-motif="3dgs">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">ICGS: Refining 3D Gaussian Splatting with Progressive In-Context Learning</div>
+            <div class="pub-authors">Yijie Fang, <strong>Xin Wei*</strong>, Yanjia Li, Qin Yang, Mingrui Zhu, Nannan Wang*, Xinbo Gao</div>
+            <div class="pub-meta">
+              <span class="venue-badge top">IEEE TCSVT 2026</span>
+              <span class="role-badge">Corresponding Author</span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected gen lead">
-          <div class="pub-title">Stylized Video Generation via Decoupled Data Synthesis and Gated Style Token Injection</div>
-          <div class="pub-authors"><strong>Xin Wei</strong>, Yijie Fang, Yanjia Li, Liangyi Wu, Qin Yang, Mingrui Zhu, Nannan Wang*, Xinbo Gao</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">ECCV 2026</span>
-            <span class="role-badge">First Author</span>
+        <li class="pub-item" data-tags="selected gen lead" data-motif="video">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">Stylized Video Generation via Decoupled Data Synthesis and Gated Style Token Injection</div>
+            <div class="pub-authors"><strong>Xin Wei</strong>, Yijie Fang, Yanjia Li, Liangyi Wu, Qin Yang, Mingrui Zhu, Nannan Wang*, Xinbo Gao</div>
+            <div class="pub-meta">
+              <span class="venue-badge top">ECCV 2026</span>
+              <span class="role-badge">First Author</span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="3d space lead">
-          <div class="pub-title">S3R-GS: Saliency-Guided Gaussian Splatting for Arbitrary-Scale Spacecraft Image Super-Resolution</div>
-          <div class="pub-authors">Chuyang Liu, Liangyi Wu, Kai Liu, Luyang Chen, <strong>Xin Wei*</strong>, Xi Yang</div>
-          <div class="pub-meta">
-            <span class="venue-badge">Remote Sensing 2026</span>
-            <span class="role-badge">Corresponding Author</span>
+        <li class="pub-item" data-tags="3d space lead" data-motif="space">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">S3R-GS: Saliency-Guided Gaussian Splatting for Arbitrary-Scale Spacecraft Image Super-Resolution</div>
+            <div class="pub-authors">Chuyang Liu, Liangyi Wu, Kai Liu, Luyang Chen, <strong>Xin Wei*</strong>, Xi Yang</div>
+            <div class="pub-meta">
+              <span class="venue-badge">Remote Sensing 2026</span>
+              <span class="role-badge">Corresponding Author</span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="3d space lead">
-          <div class="pub-title">SpaceFast-GS: Foreground-Guided 3D Gaussian Splatting for Efficient Spacecraft Reconstruction</div>
-          <div class="pub-authors">Chongbi Chen, Chuyang Liu, X Jing, <strong>Xin Wei*</strong>, Xi Yang</div>
-          <div class="pub-meta">
-            <span class="venue-badge">Remote Sensing 2026</span>
-            <span class="role-badge">Corresponding Author</span>
+        <li class="pub-item" data-tags="3d space lead" data-motif="space">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">SpaceFast-GS: Foreground-Guided 3D Gaussian Splatting for Efficient Spacecraft Reconstruction</div>
+            <div class="pub-authors">Chongbi Chen, Chuyang Liu, X Jing, <strong>Xin Wei*</strong>, Xi Yang</div>
+            <div class="pub-meta">
+              <span class="venue-badge">Remote Sensing 2026</span>
+              <span class="role-badge">Corresponding Author</span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected 3d lead">
-          <div class="pub-title">PSMix: Robust Point Cloud Recognition through Spectral Domain Mixing</div>
-          <div class="pub-authors"><strong>Xin Wei</strong>, Qin Yang, Hongji Zhao, Fei Gao, Mingrui Zhu, Nannan Wang*, Xinbo Gao</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">ICML 2026</span>
-            <span class="role-badge">First Author</span>
+        <li class="pub-item" data-tags="selected 3d lead" data-motif="spectral">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">PSMix: Robust Point Cloud Recognition through Spectral Domain Mixing</div>
+            <div class="pub-authors"><strong>Xin Wei</strong>, Qin Yang, Hongji Zhao, Fei Gao, Mingrui Zhu, Nannan Wang*, Xinbo Gao</div>
+            <div class="pub-meta">
+              <span class="venue-badge top">ICML 2026</span>
+              <span class="role-badge">First Author</span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected gen lead">
-          <div class="pub-title">Robust Cross-Modal Retrieval via Generative Semantic Refinement and Exclusion-Guided Adaptation</div>
-          <div class="pub-authors">Qin Yang, <strong>Xin Wei*</strong>, Yanjia Li, Jiasun Feng, Mingrui Zhu, Nannan Wang*, Xinbo Gao</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">ICML 2026</span>
-            <span class="role-badge">Corresponding Author</span>
+        <li class="pub-item" data-tags="selected gen lead" data-motif="crossmodal">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">Robust Cross-Modal Retrieval via Generative Semantic Refinement and Exclusion-Guided Adaptation</div>
+            <div class="pub-authors">Qin Yang, <strong>Xin Wei*</strong>, Yanjia Li, Jiasun Feng, Mingrui Zhu, Nannan Wang*, Xinbo Gao</div>
+            <div class="pub-meta">
+              <span class="venue-badge top">ICML 2026</span>
+              <span class="role-badge">Corresponding Author</span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected 3d space lead">
-          <div class="pub-title">Satellite-GS: Enhanced 2D Gaussian Splatting for Robust Satellite Reconstruction</div>
-          <div class="pub-authors">Jingyuan Wang, Minghao Liu, Xi Yang*, <strong>Xin Wei*</strong>, Lu Wang, Nannan Wang</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">IEEE TGRS 2026</span>
-            <span class="role-badge">Corresponding Author</span>
+        <li class="pub-item" data-tags="selected 3d space lead" data-motif="space">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">Satellite-GS: Enhanced 2D Gaussian Splatting for Robust Satellite Reconstruction</div>
+            <div class="pub-authors">Jingyuan Wang, Minghao Liu, Xi Yang*, <strong>Xin Wei*</strong>, Lu Wang, Nannan Wang</div>
+            <div class="pub-meta">
+              <span class="venue-badge top">IEEE TGRS 2026</span>
+              <span class="role-badge">Corresponding Author</span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected gen lead">
-          <div class="pub-title">When Lines Meet Textures: Spatial-Frequency Aligned Diffusion Features for Cross-Sparsity Correspondence</div>
-          <div class="pub-authors">Mingrui Zhu, Fengzhi Wang, <strong>Xin Wei*</strong>, Jun Wang, Nannan Wang*, Xinbo Gao</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">CVPR 2026</span>
-            <span class="role-badge">Corresponding Author</span>
+        <li class="pub-item" data-tags="selected gen lead" data-motif="crossmodal">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">When Lines Meet Textures: Spatial-Frequency Aligned Diffusion Features for Cross-Sparsity Correspondence</div>
+            <div class="pub-authors">Mingrui Zhu, Fengzhi Wang, <strong>Xin Wei*</strong>, Jun Wang, Nannan Wang*, Xinbo Gao</div>
+            <div class="pub-meta">
+              <span class="venue-badge top">CVPR 2026</span>
+              <span class="role-badge">Corresponding Author</span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="gen lead">
-          <div class="pub-title">AdaAlign: A Unified Solution for Traditional and Modern Zero-Shot Sketch-Based Image Retrieval</div>
-          <div class="pub-authors">Mingrui Zhu, Fangzhou Wang, <strong>Xin Wei*</strong>, Nannan Wang*, Xinbo Gao</div>
-          <div class="pub-meta">
-            <span class="venue-badge">Neural Networks 2026</span>
-            <span class="role-badge">Corresponding Author</span>
-            <span class="pub-links"><a href="https://arxiv.org/pdf/2507.18225" target="_blank" rel="noopener">Paper</a></span>
+        <li class="pub-item" data-tags="gen lead" data-motif="crossmodal">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">AdaAlign: A Unified Solution for Traditional and Modern Zero-Shot Sketch-Based Image Retrieval</div>
+            <div class="pub-authors">Mingrui Zhu, Fangzhou Wang, <strong>Xin Wei*</strong>, Nannan Wang*, Xinbo Gao</div>
+            <div class="pub-meta">
+              <span class="venue-badge">Neural Networks 2026</span>
+              <span class="role-badge">Corresponding Author</span>
+              <span class="pub-links"><a href="https://arxiv.org/pdf/2507.18225" target="_blank" rel="noopener">Paper</a></span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="gen">
-          <div class="pub-title">Disentangle Before Anonymize: A Two-Stage Framework for Attribute-Preserved and Occlusion-Robust De-Identification</div>
-          <div class="pub-authors">Mingrui Zhu, Dongxin Chen, <strong>Xin Wei</strong>, Nannan Wang*, Xinbo Gao</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">IEEE TIFS 2025</span>
+        <li class="pub-item" data-tags="gen" data-motif="privacy">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">Disentangle Before Anonymize: A Two-Stage Framework for Attribute-Preserved and Occlusion-Robust De-Identification</div>
+            <div class="pub-authors">Mingrui Zhu, Dongxin Chen, <strong>Xin Wei</strong>, Nannan Wang*, Xinbo Gao</div>
+            <div class="pub-meta"><span class="venue-badge top">IEEE TIFS 2025</span></div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="gen">
-          <div class="pub-title">Fine-Detailed Facial Sketch-to-Photo Synthesis with Detail-Enhanced Codebook Priors</div>
-          <div class="pub-authors">Mingrui Zhu, Jianhang Chen, <strong>Xin Wei</strong>, Nannan Wang*, Xinbo Gao</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">IEEE TCSVT 2025</span>
+        <li class="pub-item" data-tags="gen" data-motif="flow">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">Fine-Detailed Facial Sketch-to-Photo Synthesis with Detail-Enhanced Codebook Priors</div>
+            <div class="pub-authors">Mingrui Zhu, Jianhang Chen, <strong>Xin Wei</strong>, Nannan Wang*, Xinbo Gao</div>
+            <div class="pub-meta"><span class="venue-badge top">IEEE TCSVT 2025</span></div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="gen">
-          <div class="pub-title">TeSG: Textual Semantic Guidance for Infrared and Visible Image Fusion</div>
-          <div class="pub-authors">Mingrui Zhu, X Chen, <strong>Xin Wei</strong>, Nannan Wang, Xinbo Gao</div>
-          <div class="pub-meta">
-            <span class="venue-badge">arXiv:2506.16730 (2025)</span>
+        <li class="pub-item" data-tags="gen" data-motif="crossmodal">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">TeSG: Textual Semantic Guidance for Infrared and Visible Image Fusion</div>
+            <div class="pub-authors">Mingrui Zhu, X Chen, <strong>Xin Wei</strong>, Nannan Wang, Xinbo Gao</div>
+            <div class="pub-meta"><span class="venue-badge">arXiv:2506.16730 (2025)</span></div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected 3d lead">
-          <div class="pub-title">3D Test-Time Adaptation via Graph Spectral Driven Point Shift</div>
-          <div class="pub-authors"><strong>Xin Wei</strong>, Qin Yang, Yijie Fang, Mingrui Zhu, Nannan Wang*</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">ICCV 2025</span>
-            <span class="role-badge">First Author</span>
+        <li class="pub-item" data-tags="selected 3d lead" data-motif="spectral">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">3D Test-Time Adaptation via Graph Spectral Driven Point Shift</div>
+            <div class="pub-authors"><strong>Xin Wei</strong>, Qin Yang, Yijie Fang, Mingrui Zhu, Nannan Wang*</div>
+            <div class="pub-meta">
+              <span class="venue-badge top">ICCV 2025</span>
+              <span class="role-badge">First Author</span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected 3d lead">
-          <div class="pub-title">Multi-Scale Part-Based Feature Representation for 3D Domain Generalization and Adaptation</div>
-          <div class="pub-authors"><strong>Xin Wei</strong>, Xiang Gu, Jian Sun*</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">IEEE TPAMI 2025</span>
-            <span class="role-badge">First Author</span>
-            <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/10750436" target="_blank" rel="noopener">Paper</a></span>
+        <li class="pub-item" data-tags="selected 3d lead" data-motif="pointcloud">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">Multi-Scale Part-Based Feature Representation for 3D Domain Generalization and Adaptation</div>
+            <div class="pub-authors"><strong>Xin Wei</strong>, Xiang Gu, Jian Sun*</div>
+            <div class="pub-meta">
+              <span class="venue-badge top">IEEE TPAMI 2025</span>
+              <span class="role-badge">First Author</span>
+              <span class="pub-links"><a href="https://ieeexplore.ieee.org/document/10750436" target="_blank" rel="noopener">Paper</a></span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="3d">
-          <div class="pub-title">A Noising-Denoising Framework for Point Cloud Upsampling via Normalizing Flows</div>
-          <div class="pub-authors">Xin Hu, <strong>Xin Wei</strong>, Jian Sun*</div>
-          <div class="pub-meta">
-            <span class="venue-badge">Pattern Recognition 2023</span>
+        <li class="pub-item" data-tags="3d" data-motif="pointcloud">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">A Noising-Denoising Framework for Point Cloud Upsampling via Normalizing Flows</div>
+            <div class="pub-authors">Xin Hu, <strong>Xin Wei</strong>, Jian Sun*</div>
+            <div class="pub-meta"><span class="venue-badge">Pattern Recognition 2023</span></div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected 3d lead">
-          <div class="pub-title">Learning View-Based Graph Convolutional Network for Multi-View 3D Shape Analysis</div>
-          <div class="pub-authors"><strong>Xin Wei</strong>, Ruixuan Yu, Jian Sun*</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">IEEE TPAMI 2023</span>
-            <span class="role-badge">First Author</span>
-            <span class="pub-links">
-              <a href="https://ieeexplore.ieee.org/abstract/document/9947327" target="_blank" rel="noopener">Paper</a>
-              <a href="https://github.com/weixmath/view-GCN" target="_blank" rel="noopener">Code</a>
-            </span>
+        <li class="pub-item" data-tags="selected 3d lead" data-motif="viewgcn">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">Learning View-Based Graph Convolutional Network for Multi-View 3D Shape Analysis</div>
+            <div class="pub-authors"><strong>Xin Wei</strong>, Ruixuan Yu, Jian Sun*</div>
+            <div class="pub-meta">
+              <span class="venue-badge top">IEEE TPAMI 2023</span>
+              <span class="role-badge">First Author</span>
+              <span class="pub-links">
+                <a href="https://ieeexplore.ieee.org/abstract/document/9947327" target="_blank" rel="noopener">Paper</a>
+                <a href="https://github.com/weixmath/view-GCN" target="_blank" rel="noopener">Code</a>
+              </span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected 3d lead">
-          <div class="pub-title">Learning Generalizable Part-Based Feature Representation for 3D Point Clouds</div>
-          <div class="pub-authors"><strong>Xin Wei</strong>, Xiang Gu, Jian Sun*</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">NeurIPS 2022</span>
-            <span class="role-badge">First Author</span>
-            <span class="pub-links">
-              <a href="https://openreview.net/pdf?id=V03mpOjCwtg" target="_blank" rel="noopener">Paper</a>
-              <a href="https://github.com/weixmath/PDG" target="_blank" rel="noopener">Code</a>
-            </span>
+        <li class="pub-item" data-tags="selected 3d lead" data-motif="pointcloud">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">Learning Generalizable Part-Based Feature Representation for 3D Point Clouds</div>
+            <div class="pub-authors"><strong>Xin Wei</strong>, Xiang Gu, Jian Sun*</div>
+            <div class="pub-meta">
+              <span class="venue-badge top">NeurIPS 2022</span>
+              <span class="role-badge">First Author</span>
+              <span class="pub-links">
+                <a href="https://openreview.net/pdf?id=V03mpOjCwtg" target="_blank" rel="noopener">Paper</a>
+                <a href="https://github.com/weixmath/PDG" target="_blank" rel="noopener">Code</a>
+              </span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected 3d lead">
-          <div class="pub-title">Learning Canonical View Representation for 3D Shape Recognition with Arbitrary Views</div>
-          <div class="pub-authors"><strong>Xin Wei</strong>, Yifei Gong, Fudong Wang, Xing Sun, Jian Sun*</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">ICCV 2021</span>
-            <span class="role-badge">First Author</span>
-            <span class="pub-links">
-              <a href="https://gr.xjtu.edu.cn/documents/15796/1401787/ICCV_final.pdf/f2b7980a-8957-a61b-ef9d-c87cb2c3ec51?t=1629164854373" target="_blank" rel="noopener">Paper</a>
-              <a href="https://github.com/weixmath/CVR" target="_blank" rel="noopener">Code</a>
-            </span>
+        <li class="pub-item" data-tags="selected 3d lead" data-motif="viewgcn">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">Learning Canonical View Representation for 3D Shape Recognition with Arbitrary Views</div>
+            <div class="pub-authors"><strong>Xin Wei</strong>, Yifei Gong, Fudong Wang, Xing Sun, Jian Sun*</div>
+            <div class="pub-meta">
+              <span class="venue-badge top">ICCV 2021</span>
+              <span class="role-badge">First Author</span>
+              <span class="pub-links">
+                <a href="https://gr.xjtu.edu.cn/documents/15796/1401787/ICCV_final.pdf/f2b7980a-8957-a61b-ef9d-c87cb2c3ec51?t=1629164854373" target="_blank" rel="noopener">Paper</a>
+                <a href="https://github.com/weixmath/CVR" target="_blank" rel="noopener">Code</a>
+              </span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected 3d">
-          <div class="pub-title">Deep Positional and Relational Feature Learning for Rotation-Invariant Point Cloud Analysis</div>
-          <div class="pub-authors">Ruixuan Yu, <strong>Xin Wei</strong>, Federico Tombari, Jian Sun*</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">ECCV 2020</span>
-            <span class="pub-links"><a href="https://arxiv.org/abs/2011.09080" target="_blank" rel="noopener">Paper</a></span>
+        <li class="pub-item" data-tags="selected 3d" data-motif="pointcloud">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">Deep Positional and Relational Feature Learning for Rotation-Invariant Point Cloud Analysis</div>
+            <div class="pub-authors">Ruixuan Yu, <strong>Xin Wei</strong>, Federico Tombari, Jian Sun*</div>
+            <div class="pub-meta">
+              <span class="venue-badge top">ECCV 2020</span>
+              <span class="pub-links"><a href="https://arxiv.org/abs/2011.09080" target="_blank" rel="noopener">Paper</a></span>
+            </div>
           </div>
         </li>
 
-        <li class="pub-item" data-tags="selected 3d lead">
-          <div class="pub-title">View-GCN: View-Based Graph Convolutional Network for 3D Shape Analysis</div>
-          <div class="pub-authors"><strong>Xin Wei</strong>, Ruixuan Yu, Jian Sun*</div>
-          <div class="pub-meta">
-            <span class="venue-badge top">CVPR 2020</span>
-            <span class="role-badge">First Author</span>
-            <span class="pub-links">
-              <a href="https://gr.xjtu.edu.cn/c/document_library/get_file?folderId=1401787&name=DLFE-129432.pdf" target="_blank" rel="noopener">Paper</a>
-              <a href="https://github.com/weixmath/view-GCN" target="_blank" rel="noopener">Code</a>
-            </span>
+        <li class="pub-item" data-tags="selected 3d lead" data-motif="viewgcn">
+          <div class="pub-thumb"></div>
+          <div class="pub-body">
+            <div class="pub-title">View-GCN: View-Based Graph Convolutional Network for 3D Shape Analysis</div>
+            <div class="pub-authors"><strong>Xin Wei</strong>, Ruixuan Yu, Jian Sun*</div>
+            <div class="pub-meta">
+              <span class="venue-badge top">CVPR 2020</span>
+              <span class="role-badge">First Author</span>
+              <span class="pub-links">
+                <a href="https://gr.xjtu.edu.cn/c/document_library/get_file?folderId=1401787&name=DLFE-129432.pdf" target="_blank" rel="noopener">Paper</a>
+                <a href="https://github.com/weixmath/view-GCN" target="_blank" rel="noopener">Code</a>
+              </span>
+            </div>
           </div>
         </li>
       </ul>
-    </section>
-
-    <section id="grants">
-      <h2>Grants &amp; Honors</h2>
-      <div class="two-col">
-        <div class="card">
-          <h3>Research Grants (PI)</h3>
-          <ul>
-            <li><strong>NSFC Young Scientists Fund</strong>, 2025 – Present.</li>
-            <li><strong>National Postdoctoral Program for Innovative Talents / Support Plan (Grade B)</strong>, 2025.</li>
-            <li><strong>China Postdoctoral Science Foundation General Grant</strong> (77th Batch), 2025.</li>
-            <li><strong>Shaanxi Postdoctoral Research Project Special Grant</strong> (11 awardees province-wide), 2025.</li>
-            <li><strong>Fundamental Research Funds for the Central Universities</strong>.</li>
-            <li><em>Key Member</em> in NSFC General Programs and National Key R&amp;D Program of China.</li>
-          </ul>
-        </div>
-
-        <div class="card">
-          <h3>Selected Honors</h3>
-          <ul>
-            <li><strong>ICML Silver Reviewer</strong>, 2026.</li>
-            <li><strong>Xi'an Young Talent Support Program (Class A)</strong>, 2026.</li>
-            <li><strong>Xi'an Jiaotong University Outstanding Doctoral Dissertation</strong>, 2026.</li>
-            <li><strong>CSIG Doctoral Dissertation Incentive Program Nominee</strong> (21 nominees nationwide), 2025.</li>
-          </ul>
-        </div>
-      </div>
     </section>
 
     <section id="service">
@@ -720,15 +634,11 @@
       <div class="two-col">
         <div class="card">
           <h3>Conference Reviewer</h3>
-          <p style="margin: 0; font-size: 14.5px; color: var(--muted);">
-            CVPR, ICCV, ECCV, NeurIPS, ICLR, ICML (Silver Reviewer 2026), AAAI
-          </p>
+          <p>CVPR, ICCV, ECCV, NeurIPS, ICLR, ICML (<strong>Silver Reviewer 2026</strong>), AAAI</p>
         </div>
         <div class="card">
           <h3>Journal Reviewer</h3>
-          <p style="margin: 0; font-size: 14.5px; color: var(--muted);">
-            IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), International Journal of Computer Vision (IJCV)
-          </p>
+          <p>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), International Journal of Computer Vision (IJCV)</p>
         </div>
       </div>
     </section>
@@ -736,8 +646,7 @@
     <section id="students">
       <h2>Prospective Students</h2>
       <div class="callout">
-        <strong>We are actively recruiting!</strong> Our group has sufficient funding and GPU computing resources. We welcome self-motivated <strong>2027 Master's students</strong> and <strong>undergraduate research interns</strong> interested in 3D Vision (3DGS, point clouds), Video Generation, Multimodal Generalization, and AI for Science.<br />
-        Please email your CV to <a href="mailto:weixin@xidian.edu.cn">weixin@xidian.edu.cn</a>. Office: Room 908, Old Science &amp; Technology Building (老科技楼 908), Xidian University.
+        I am actively recruiting self-motivated Master's students and research interns interested in <strong>3D Vision (3DGS, point clouds)</strong>, <strong>Video Generation</strong>, <strong>Multimodal Generalization</strong>, and <strong>AI for Science</strong>. Please send your CV to <span class="email-pill">weixin [at] xidian.edu.cn</span>.
       </div>
     </section>
   </main>
@@ -748,9 +657,117 @@
   </footer>
 
   <script>
+    const MOTIFS = {
+      '3dgs': `
+        <svg viewBox="0 0 164 102" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="g1" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#2563eb" stop-opacity="0.85"/><stop offset="100%" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+            <radialGradient id="g2" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.8"/><stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+            <radialGradient id="g3" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#7c3aed" stop-opacity="0.75"/><stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="164" height="102" fill="#f8fafc"/>
+          <ellipse cx="62" cy="48" rx="34" ry="20" transform="rotate(-18 62 48)" fill="url(#g1)"/>
+          <ellipse cx="98" cy="56" rx="30" ry="18" transform="rotate(24 98 56)" fill="url(#g2)"/>
+          <ellipse cx="80" cy="36" rx="22" ry="14" transform="rotate(8 80 36)" fill="url(#g3)"/>
+          <circle cx="52" cy="46" r="2.2" fill="#1e3a8a"/><circle cx="72" cy="54" r="2.2" fill="#1e3a8a"/>
+          <circle cx="95" cy="49" r="2.2" fill="#0369a1"/><circle cx="110" cy="60" r="2.2" fill="#0369a1"/>
+          <text x="10" y="92" font-size="9.5" font-family="sans-serif" font-weight="600" fill="#475569">3D Gaussian Splatting</text>
+        </svg>`,
+      'space': `
+        <svg viewBox="0 0 164 102" xmlns="http://www.w3.org/2000/svg">
+          <rect width="164" height="102" fill="#0f172a"/>
+          <circle cx="24" cy="20" r="1" fill="#94a3b8"/><circle cx="142" cy="18" r="1.2" fill="#e2e8f0"/><circle cx="132" cy="74" r="1" fill="#94a3b8"/>
+          <path d="M18 82 Q82 54 146 82" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <rect x="68" y="34" width="28" height="18" rx="3" fill="#38bdf8" fill-opacity="0.9"/>
+          <rect x="36" y="37" width="28" height="12" rx="1.5" fill="#1d4ed8" stroke="#60a5fa" stroke-width="1"/>
+          <rect x="100" y="37" width="28" height="12" rx="1.5" fill="#1d4ed8" stroke="#60a5fa" stroke-width="1"/>
+          <line x1="82" y1="52" x2="82" y2="68" stroke="#fbbf24" stroke-width="1.5"/>
+          <text x="10" y="94" font-size="9.5" font-family="sans-serif" font-weight="600" fill="#cbd5e1">Spacecraft / Satellite 3D</text>
+        </svg>`,
+      'video': `
+        <svg viewBox="0 0 164 102" xmlns="http://www.w3.org/2000/svg">
+          <rect width="164" height="102" fill="#fdf4ff"/>
+          <rect x="16" y="20" width="44" height="34" rx="5" fill="#e9d5ff" stroke="#9333ea" stroke-width="1.2"/>
+          <rect x="34" y="28" width="44" height="34" rx="5" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.2"/>
+          <rect x="52" y="36" width="44" height="34" rx="5" fill="#c4b5fd" stroke="#6d28d9" stroke-width="1.4"/>
+          <polygon points="70,48 70,58 79,53" fill="#4c1d95"/>
+          <rect x="110" y="26" width="38" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
+          <circle cx="129" cy="42" r="7" fill="#f59e0b" fill-opacity="0.7"/>
+          <path d="M96 52 L110 46" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="2 2"/>
+          <text x="10" y="92" font-size="9.5" font-family="sans-serif" font-weight="600" fill="#6b21a8">Stylized Video Generation</text>
+        </svg>`,
+      'spectral': `
+        <svg viewBox="0 0 164 102" xmlns="http://www.w3.org/2000/svg">
+          <rect width="164" height="102" fill="#f0fdf4"/>
+          <path d="M16 58 Q36 22 56 54 T96 48 T144 42" fill="none" stroke="#16a34a" stroke-width="2"/>
+          <path d="M16 64 Q40 44 64 60 T112 50 T144 56" fill="none" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="3 2"/>
+          <circle cx="42" cy="38" r="3" fill="#15803d"/><circle cx="74" cy="48" r="3" fill="#15803d"/>
+          <circle cx="114" cy="44" r="3" fill="#0369a1"/><circle cx="132" cy="48" r="3" fill="#0369a1"/>
+          <text x="10" y="92" font-size="9.5" font-family="sans-serif" font-weight="600" fill="#166534">Spectral Graph &amp; 3D</text>
+        </svg>`,
+      'viewgcn': `
+        <svg viewBox="0 0 164 102" xmlns="http://www.w3.org/2000/svg">
+          <rect width="164" height="102" fill="#eff6ff"/>
+          <circle cx="82" cy="46" r="14" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+          <circle cx="34" cy="26" r="7" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.2"/>
+          <circle cx="130" cy="26" r="7" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.2"/>
+          <circle cx="34" cy="66" r="7" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.2"/>
+          <circle cx="130" cy="66" r="7" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.2"/>
+          <line x1="40" y1="29" x2="70" y2="40" stroke="#3b82f6" stroke-width="1.3"/>
+          <line x1="124" y1="29" x2="94" y2="40" stroke="#3b82f6" stroke-width="1.3"/>
+          <line x1="40" y1="63" x2="70" y2="52" stroke="#3b82f6" stroke-width="1.3"/>
+          <line x1="124" y1="63" x2="94" y2="52" stroke="#3b82f6" stroke-width="1.3"/>
+          <text x="10" y="92" font-size="9.5" font-family="sans-serif" font-weight="600" fill="#1e40af">Multi-View Graph 3D</text>
+        </svg>`,
+      'pointcloud': `
+        <svg viewBox="0 0 164 102" xmlns="http://www.w3.org/2000/svg">
+          <rect width="164" height="102" fill="#f8fafc"/>
+          <g fill="#2563eb">
+            <circle cx="48" cy="42" r="2.2"/><circle cx="56" cy="34" r="2.2"/><circle cx="64" cy="44" r="2.2"/>
+            <circle cx="54" cy="52" r="2.2"/><circle cx="72" cy="36" r="2.2"/><circle cx="80" cy="48" r="2.2"/>
+          </g>
+          <g fill="#0ea5e9">
+            <circle cx="94" cy="38" r="2.2"/><circle cx="102" cy="48" r="2.2"/><circle cx="110" cy="36" r="2.2"/>
+            <circle cx="116" cy="50" r="2.2"/><circle cx="88" cy="56" r="2.2"/><circle cx="106" cy="60" r="2.2"/>
+          </g>
+          <rect x="40" y="26" width="84" height="44" rx="6" fill="none" stroke="#94a3b8" stroke-dasharray="3 2"/>
+          <text x="10" y="92" font-size="9.5" font-family="sans-serif" font-weight="600" fill="#475569">3D Point Cloud Analysis</text>
+        </svg>`,
+      'crossmodal': `
+        <svg viewBox="0 0 164 102" xmlns="http://www.w3.org/2000/svg">
+          <rect width="164" height="102" fill="#fff7ed"/>
+          <rect x="20" y="24" width="44" height="44" rx="6" fill="#fed7aa" stroke="#ea580c" stroke-width="1.3"/>
+          <path d="M28 54 L38 38 L48 50 L56 42" fill="none" stroke="#9a3412" stroke-width="1.6"/>
+          <rect x="100" y="24" width="44" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.3"/>
+          <circle cx="122" cy="46" r="10" fill="#3b82f6" fill-opacity="0.7"/>
+          <path d="M68 46 L96 46" stroke="#475569" stroke-width="1.5" stroke-dasharray="3 2"/>
+          <text x="10" y="92" font-size="9.5" font-family="sans-serif" font-weight="600" fill="#9a3412">Cross-Modal Alignment</text>
+        </svg>`,
+      'flow': `
+        <svg viewBox="0 0 164 102" xmlns="http://www.w3.org/2000/svg">
+          <rect width="164" height="102" fill="#fef2f2"/>
+          <path d="M22 62 C52 24, 112 24, 142 62" fill="none" stroke="#dc2626" stroke-width="2"/>
+          <path d="M22 62 L142 62" fill="none" stroke="#f87171" stroke-width="1.2" stroke-dasharray="3 2"/>
+          <circle cx="22" cy="62" r="4" fill="#991b1b"/><circle cx="142" cy="62" r="4" fill="#2563eb"/>
+          <text x="10" y="92" font-size="9.5" font-family="sans-serif" font-weight="600" fill="#991b1b">Rectified Flow &amp; Sketch</text>
+        </svg>`,
+      'privacy': `
+        <svg viewBox="0 0 164 102" xmlns="http://www.w3.org/2000/svg">
+          <rect width="164" height="102" fill="#f1f5f9"/>
+          <path d="M82 18 L112 30 V50 C112 65 98 76 82 80 C66 76 52 65 52 50 V30 Z" fill="#cbd5e1" stroke="#334155" stroke-width="1.4"/>
+          <circle cx="82" cy="46" r="8" fill="#475569"/>
+          <text x="10" y="94" font-size="9.5" font-family="sans-serif" font-weight="600" fill="#334155">Privacy De-Identification</text>
+        </svg>`
+    };
+
+    document.querySelectorAll('.pub-item').forEach(item => {
+      const thumb = item.querySelector('.pub-thumb');
+      const motif = item.dataset.motif || 'pointcloud';
+      if (thumb) thumb.innerHTML = MOTIFS[motif] || MOTIFS.pointcloud;
+    });
+
     const buttons = document.querySelectorAll('.filter-btn');
     const items = document.querySelectorAll('.pub-item');
-
     buttons.forEach(btn => {
       btn.addEventListener('click', () => {
         buttons.forEach(b => b.classList.remove('active'));
