@@ -762,14 +762,11 @@
 
     document.querySelectorAll('.pub-item').forEach(item => {
       const thumb = item.querySelector('.pub-thumb');
-      const img = item.dataset.img;
-      const motif = item.dataset.motif || 'pointcloud';
       if (thumb) {
-        if (img) {
-          thumb.innerHTML = `<img src="${img}" alt="Paper figure" loading="lazy" style="width:100%;height:100%;object-fit:contain;background:#ffffff;padding:3px;" />`;
-        } else {
-          thumb.innerHTML = MOTIFS[motif] || MOTIFS.pointcloud;
-        }
+        thumb.style.borderStyle = 'dashed';
+        thumb.style.borderColor = '#cbd5e1';
+        thumb.style.background = '#f8fafc';
+        thumb.innerHTML = '';
       }
     });
 
